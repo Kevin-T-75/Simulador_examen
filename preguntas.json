@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "curso": "RAZONAMIENTO MATEMÁTICO",
+    "enunciado": "Se tiene 4 números pares consecutivos.\nLa suma de los 3 menores es igual al doble del mayor aumentado en 8 unidades.\nHalle el producto de cifras del menor número.",
+    "opciones": {
+      "A": "10",
+      "B": "4",
+      "C": "8",
+      "D": "6",
+      "E": "9"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 2,
+    "curso": "RAZONAMIENTO MATEMÁTICO",
+    "enunciado": "Se tiene 3 números impares consecutivos.\nEl doble de la suma de los menores, disminuido en 2 unidades, es igual al triple del mayor aumentado en 1 unidad.\nHalle el producto de cifras del mayor.",
+    "opciones": {
+      "A": "8",
+      "B": "12",
+      "C": "18",
+      "D": "6",
+      "E": "7"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "id": 3,
+    "curso": "RAZONAMIENTO MATEMÁTICO",
+    "enunciado": "Se tiene tres números consecutivos.\nLa quinta parte del menor, aumentado en la mitad del número intermedio, es igual al mayor disminuido en 12 unidades.\nHalle la suma de cifras del mayor de los números.",
+    "opciones": {
+      "A": "8",
+      "B": "12",
+      "C": "10",
+      "D": "7",
+      "E": "9"
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "id": 4,
+    "curso": "RAZONAMIENTO MATEMÁTICO",
+    "enunciado": "Se tiene tres números pares consecutivos.\nLa tercera parte del menor, más la cuarta parte del número intermedio, más la mitad del mayor resulta igual a 22.\nHalle la suma de cifras del número intermedio.",
+    "opciones": {
+      "A": "2",
+      "B": "5",
+      "C": "4",
+      "D": "9",
+      "E": "8"
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 5,
+    "curso": "RAZONAMIENTO MATEMÁTICO",
+    "enunciado": "Se tiene 4 números impares consecutivos ordenados de menor a mayor.\nEl menor aumentado en la tercera parte del segundo y todo esto disminuido en 2 unidades, es igual a la mitad de la suma del tercer y cuarto número (los 2 mayores).\nHalle la suma de cifras del menor número.",
+    "opciones": {
+      "A": "10",
+      "B": "7",
+      "C": "9",
+      "D": "6",
+      "E": "8"
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "id": 6,
+    "curso": "GEOMETRÍA",
+    "enunciado": "Según la figura mostrada, calcule el valor de x.",
+    "imagen": "imagenes/eje_1.PNG",
+    "opciones": {
+      "A": "50°",
+      "B": "60°",
+      "C": "65°",
+      "D": "70°",
+      "E": "80°"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "id": 7,
+    "curso": "GEOMETRÍA",
+    "enunciado": "Según la figura mostrada, calcule el valor de x.",
+    "imagen": "imagenes/eje_2.PNG",
+    "opciones": {
+      "A": "60°",
+      "B": "45°",
+      "C": "50°",
+      "D": "30°",
+      "E": "20°"
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "id": 8,
+    "curso": "GEOMETRÍA",
+    "enunciado": "Según la figura mostrada, calcule el valor de x.",
+    "imagen": "imagenes/eje_3.PNG",
+    "opciones": {
+      "A": "125°",
+      "B": "119°",
+      "C": "110",
+      "D": "95°",
+      "E": "102°"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 9,
+    "curso": "GEOMETRÍA",
+    "enunciado": "Según la figura mostrada, calcule el valor de x.",
+    "imagen": "imagenes/eje_4.PNG",
+    "opciones": {
+      "A": "60°",
+      "B": "45°",
+      "C": "30°",
+      "D": "65°",
+      "E": "90°"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "id": 10,
+    "curso": "GEOMETRÍA",
+    "enunciado": "Según la figura mostrada, calcule el valor de x.",
+    "imagen": "imagenes/eje_5.PNG",
+    "opciones": {
+      "A": "10",
+      "B": "20°",
+      "C": "30°",
+      "D": "40°",
+      "E": "50°"
+    },
+    "respuesta_correcta": "B"
+  }
+]

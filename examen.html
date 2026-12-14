@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulacro en curso</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 16px;
+      color: #222;
+      background-color: #f7f8fa;
+    }
+    .tarjeta {
+      background: #ffffff;
+      border: 1px solid #e2e6ec;
+      border-radius: 10px;
+      padding: 28px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    .imagen-pregunta {
+    display: block;
+    max-width: 100%;
+    max-height: 320px;
+    margin: 14px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    }
+    .oculto { display: none; }
+    .enunciado { white-space: pre-line; font-size: 1.1rem; margin: 15px 0; }
+    .opcion { display: block; margin: 8px 0; padding: 10px; border: 1px solid #ccc; border-radius: 6px; cursor: pointer; }
+    .controles { margin-top: 20px; display: flex; gap: 10px; }
+    button { padding: 10px 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <!-- EXAMEN EN CURSO -->
+  <div id="pantalla-examen" class="tarjeta">
+    <div>
+      <strong>Tiempo restante: <span id="reloj">15:00</span></strong> |
+      <span>Pregunta <span id="num-actual">1</span> de <span id="total-preguntas">0</span></span>
+    </div>
+    <p id="curso-pregunta"></p>
+    <div id="enunciado-pregunta" class="enunciado"></div>
+    <img id="imagen-pregunta" class="imagen-pregunta oculto" alt="Figura del ejercicio">
+    <div id="opciones-contenedor"></div>
+
+    <div class="controles">
+      <button id="btn-anterior">Anterior</button>
+      <button id="btn-siguiente">Siguiente</button>
+      <button id="btn-finalizar">Finalizar examen</button>
+    </div>
+  </div>
+
+  <!-- RESULTADOS -->
+  <div id="pantalla-resultados" class="tarjeta oculto">
+    <h2>Resultados</h2>
+    <p id="resumen-puntaje"></p>
+    <div id="detalle-preguntas"></div>
+    <br>
+    <a href="index.html">Volver al inicio</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
